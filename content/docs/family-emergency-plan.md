@@ -4,6 +4,8 @@ type: docs
 weight: 7
 ---
 
+![Illustration of household meeting places and an out-of-area contact](/images/family-plan.svg)
+
 Agree on a plan before an earthquake. Write it down, share it with everyone in the household, and practise it.
 
 ## Decide where to meet

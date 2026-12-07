@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="title description">
+  <title id="title">Make your home safer</title>
+  <desc id="description">House room with heavy furniture secured to the wall, low heavy items, an uncluttered exit and a sturdy table.</desc>
+  <rect width="900" height="360" rx="18" fill="#f4f8fb"/>
+  <rect x="80" y="55" width="740" height="250" rx="8" fill="#fff" stroke="#31596d" stroke-width="5"/>
+  <path d="M80 55 L450 10 L820 55" fill="#d7e8f1" stroke="#31596d" stroke-width="5"/>
+  <rect x="660" y="95" width="115" height="210" fill="#e5edf1" stroke="#31596d" stroke-width="4"/>
+  <path d="M690 95 V305 M725 95 V305" stroke="#b9cbd4" stroke-width="3"/>
+  <rect x="300" y="205" width="220" height="22" rx="4" fill="#c69b62" stroke="#31596d" stroke-width="4"/>
+  <path d="M326 227 V305 M494 227 V305" stroke="#31596d" stroke-width="12"/>
+  <g stroke="#31596d" stroke-width="5" fill="#d7e8f1">
+    <rect x="120" y="95" width="145" height="210"/>
+    <path d="M120 160 H265 M120 225 H265"/>
+  </g>
+  <g fill="#d56a44" stroke="#18384b" stroke-width="3">
+    <rect x="135" y="112" width="115" height="35" rx="4"/>
+    <rect x="135" y="177" width="115" height="35" rx="4"/>
+  </g>
+  <path d="M265 105 L292 130 M265 225 L292 250" stroke="#d56a44" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#18384b" font-family="Arial, sans-serif" font-size="15">
+    <text x="115" y="330" font-weight="700">Secure tall furniture</text>
+    <text x="352" y="330" font-weight="700">Identify sturdy cover</text>
+    <text x="620" y="330" font-weight="700">Keep exits clear</text>
+  </g>
+</svg>

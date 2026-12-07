@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="title description">
+  <title id="title">Stay safe after earthquake shaking</title>
+  <desc id="description">Damaged building, fallen power line and aftershock warning beside safe actions for people.</desc>
+  <rect width="900" height="360" rx="18" fill="#f4f8fb"/>
+  <rect x="58" y="86" width="260" height="210" fill="#fff" stroke="#31596d" stroke-width="6"/>
+  <path d="M58 86 L188 24 L318 86Z" fill="#d7e8f1" stroke="#31596d" stroke-width="6"/>
+  <path d="M188 90 V296 M58 190 H318" stroke="#31596d" stroke-width="5"/>
+  <path d="M188 190 L278 296 M188 190 L100 296" stroke="#d56a44" stroke-width="8"/>
+  <path d="M420 70 C510 120 580 50 665 95" fill="none" stroke="#31596d" stroke-width="5"/>
+  <path d="M665 95 L780 230" fill="none" stroke="#18384b" stroke-width="7"/>
+  <path d="M780 230 L810 300" fill="none" stroke="#18384b" stroke-width="7"/>
+  <path d="M440 70 L390 330" fill="none" stroke="#18384b" stroke-width="12"/>
+  <g fill="#d56a44" stroke="#18384b" stroke-width="3">
+    <path d="M382 250 C420 220 445 250 430 290 C392 310 370 282 382 250Z"/>
+  </g>
+  <g fill="#18384b" font-family="Arial, sans-serif" font-size="17">
+    <text x="345" y="330" font-weight="700">Check for injuries</text>
+    <text x="555" y="330" font-weight="700">Avoid damaged power lines</text>
+  </g>
+  <rect x="545" y="135" width="260" height="92" rx="10" fill="#fff4d8" stroke="#e6a84b" stroke-width="4"/>
+  <text x="675" y="170" text-anchor="middle" fill="#18384b" font-family="Arial, sans-serif" font-size="18" font-weight="700">Expect aftershocks</text>
+  <text x="675" y="198" text-anchor="middle" fill="#18384b" font-family="Arial, sans-serif" font-size="16">Drop, Cover, and Hold On</text>
+</svg>

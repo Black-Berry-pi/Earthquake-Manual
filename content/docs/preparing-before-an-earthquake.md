@@ -4,6 +4,8 @@ type: docs
 weight: 2
 ---
 
+![Illustration of simple actions to make a home safer before an earthquake](/images/home-safety-check.svg)
+
 Preparation can reduce injuries and make it easier for your household to cope if services are disrupted.
 
 ## Make your home safer

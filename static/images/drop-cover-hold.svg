@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="title description">
+  <title id="title">Drop, Cover and Hold On</title>
+  <desc id="description">Three illustrated steps showing a person drop to hands and knees, take cover under a table and hold on.</desc>
+  <rect width="900" height="360" rx="18" fill="#f4f8fb"/>
+  <g fill="none" stroke="#31596d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="40" y="65" width="245" height="220" rx="12" fill="#fff"/>
+    <rect x="328" y="65" width="245" height="220" rx="12" fill="#fff"/>
+    <rect x="616" y="65" width="245" height="220" rx="12" fill="#fff"/>
+  </g>
+  <g fill="#18384b" font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="162" y="48" font-size="22" font-weight="700">1. DROP</text>
+    <text x="450" y="48" font-size="22" font-weight="700">2. COVER</text>
+    <text x="738" y="48" font-size="22" font-weight="700">3. HOLD ON</text>
+  </g>
+  <g stroke="#31596d" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="#d56a44">
+    <circle cx="150" cy="155" r="22" fill="#e6a84b"/>
+    <path d="M150 177 L130 225 L95 245 M150 177 L185 225 L215 245 M130 225 L160 245" fill="none"/>
+  </g>
+  <g stroke="#31596d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="410" cy="205" r="21" fill="#e6a84b"/>
+    <path d="M410 226 L390 260 M410 226 L445 260" fill="none"/>
+    <rect x="370" y="150" width="160" height="16" rx="5" fill="#c69b62"/>
+    <path d="M385 166 V275 M515 166 V275" fill="none"/>
+  </g>
+  <g stroke="#31596d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="700" cy="205" r="21" fill="#e6a84b"/>
+    <path d="M700 226 L680 260 M700 226 L735 260" fill="none"/>
+    <rect x="660" y="150" width="160" height="16" rx="5" fill="#c69b62"/>
+    <path d="M675 166 V275 M805 166 V275" fill="none"/>
+    <path d="M690 225 L660 245 M710 225 L740 245" stroke="#d56a44" stroke-width="8"/>
+  </g>
+</svg>

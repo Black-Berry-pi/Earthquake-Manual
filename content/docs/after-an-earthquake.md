@@ -4,6 +4,8 @@ type: docs
 weight: 4
 ---
 
+![Illustration of after-earthquake checks and hazards](/images/after-earthquake.svg)
+
 After the shaking stops, hazards may remain and aftershocks may occur. Take care before moving around.
 
 ## Check people and get help

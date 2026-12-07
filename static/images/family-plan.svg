@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="title description">
+  <title id="title">Family earthquake emergency plan</title>
+  <desc id="description">Household members connected to meeting points and an out-of-area contact on a simple map.</desc>
+  <rect width="900" height="360" rx="18" fill="#f4f8fb"/>
+  <rect x="55" y="55" width="790" height="250" rx="12" fill="#fff" stroke="#31596d" stroke-width="5"/>
+  <path d="M55 180 H845 M310 55 V305 M610 55 V305" fill="none" stroke="#d7e8f1" stroke-width="24"/>
+  <g fill="#d7e8f1" stroke="#31596d" stroke-width="4">
+    <rect x="120" y="100" width="130" height="100" rx="8"/>
+    <path d="M105 100 L185 50 L265 100Z"/>
+  </g>
+  <g fill="#18384b" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">
+    <text x="185" y="230" font-weight="700">Meeting near home</text>
+  </g>
+  <g fill="#e6a84b" stroke="#31596d" stroke-width="4">
+    <circle cx="420" cy="105" r="28"/><path d="M420 133 V160 M420 145 L390 172 M420 145 L450 172" fill="none"/>
+  </g>
+  <g fill="#18384b" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">
+    <text x="420" y="230" font-weight="700">Trusted contact</text>
+  </g>
+  <g fill="#d56a44" stroke="#31596d" stroke-width="4">
+    <path d="M680 76 L750 76 L780 108 L750 138 L680 138 L650 108Z"/>
+  </g>
+  <g fill="#18384b" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">
+    <text x="715" y="230" font-weight="700">Out-of-area meeting</text>
+  </g>
+  <path d="M250 150 C300 150 320 115 390 115 M450 115 C520 115 540 110 650 108" fill="none" stroke="#54788a" stroke-width="5" stroke-dasharray="10 8"/>
+</svg>

@@ -4,6 +4,8 @@ type: docs
 weight: 3
 ---
 
+![Three-step illustration of Drop, Cover and Hold On](/images/drop-cover-hold.svg)
+
 When shaking starts, protect yourself immediately. **Drop, Cover, and Hold On** is the key action:
 
 1. **Drop** to your hands and knees so the shaking is less likely to knock you down.

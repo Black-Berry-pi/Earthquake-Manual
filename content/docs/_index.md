@@ -5,6 +5,8 @@ type: docs
 
 Use this manual to learn about earthquake risks and prepare your household and community. Start with the introduction, then explore the steps that fit your needs.
 
+![Home safety, survival supplies and a family emergency plan](/images/family-plan.svg)
+
 > **In immediate danger?** Call **000** in Australia. Always follow current advice from your state or territory emergency service.
 
 {{< cards >}}

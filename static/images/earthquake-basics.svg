@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="title description">
+  <title id="title">How an earthquake starts</title>
+  <desc id="description">Cross-section showing a fault beneath the surface, a focus below ground and an epicentre above ground.</desc>
+  <rect width="900" height="360" rx="18" fill="#f4f8fb"/>
+  <path d="M0 145 C210 118 318 166 450 138 C594 108 704 158 900 128 V360 H0Z" fill="#dceadf"/>
+  <path d="M0 145 C210 118 318 166 450 138 C594 108 704 158 900 128" fill="none" stroke="#31596d" stroke-width="8"/>
+  <path d="M376 360 L520 145" fill="none" stroke="#b86e3d" stroke-width="22"/>
+  <path d="M376 360 L520 145" fill="none" stroke="#f3c878" stroke-width="6" stroke-dasharray="14 10"/>
+  <circle cx="450" cy="252" r="24" fill="#d56a44"/>
+  <circle cx="450" cy="252" r="10" fill="#fff"/>
+  <circle cx="450" cy="138" r="15" fill="#18384b"/>
+  <path d="M450 138 V252" fill="none" stroke="#18384b" stroke-width="4" stroke-dasharray="8 8"/>
+  <g fill="#18384b" font-family="Arial, sans-serif">
+    <text x="510" y="67" font-size="22" font-weight="700">Epicentre</text>
+    <text x="510" y="94" font-size="16">Point on the surface above the focus</text>
+    <text x="492" y="286" font-size="22" font-weight="700">Focus</text>
+    <text x="492" y="313" font-size="16">Where rupture begins underground</text>
+  </g>
+  <path d="M498 80 H463 L450 123" fill="none" stroke="#54788a" stroke-width="3"/>
+  <path d="M480 277 L463 263" fill="none" stroke="#54788a" stroke-width="3"/>
+  <text x="68" y="72" fill="#18384b" font-family="Arial, sans-serif" font-size="22" font-weight="700">Stress builds along a fault</text>
+</svg>

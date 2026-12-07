@@ -4,6 +4,8 @@ type: docs
 weight: 6
 ---
 
+![Illustration of common earthquake hazards](/images/earthquake-hazards.svg)
+
 The shaking is not the only danger. An earthquake can damage buildings and infrastructure and create hazards that continue after the ground stops moving.
 
 | Hazard | Why it matters | Safer response |

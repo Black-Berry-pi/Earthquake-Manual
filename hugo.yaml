@@ -25,6 +25,11 @@ menu:
       weight: 2
       params:
         type: search
+    - name: Source code
+      url: https://github.com/Black-Berry-pi/Earthquake-Manual
+      weight: 3
+      params:
+        icon: github
 
 params:
   navbar:

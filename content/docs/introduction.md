@@ -4,6 +4,8 @@ type: docs
 weight: 1
 ---
 
+![Diagram explaining the focus and epicentre of an earthquake](/images/earthquake-basics.svg)
+
 An earthquake is ground shaking caused when rocks beneath Earth's surface suddenly break and move along a fault. The movement releases energy that travels through the ground as seismic waves. The underground starting point is called the **focus** (or hypocentre); the point directly above it on the surface is the **epicentre**.
 
 ## What causes earthquakes?
