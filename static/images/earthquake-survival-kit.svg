@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-labelledby="title description">
+  <title id="title">Earthquake survival kit</title>
+  <desc id="description">A labelled backpack diagram showing water, food, first aid and medicines, a torch and batteries, a radio and power bank, and important documents and contact details.</desc>
+  <rect width="900" height="430" rx="18" fill="#f4f8fb"/>
+  <text x="450" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#18384b">Pack for your household</text>
+
+  <g stroke="#31596d" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M365 111 C365 67 535 67 535 111"/>
+    <path d="M350 118 Q450 82 550 118 L572 341 Q570 367 543 371 L357 371 Q330 367 328 341 L350 118Z" fill="#d7e8f1"/>
+    <path d="M350 218 Q450 194 550 218 L557 313 Q450 335 343 313Z" fill="#b9d5e3"/>
+    <path d="M390 127 H510 V188 H390Z" fill="#fff" />
+    <path d="M425 123 Q450 101 475 123"/>
+    <path d="M407 252 H493 V305 H407Z" fill="#fff"/>
+    <path d="M425 267 H475 M425 281 H475 M425 295 H462"/>
+  </g>
+  <text x="450" y="159" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#18384b">SURVIVAL</text>
+  <text x="450" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#18384b">KIT</text>
+
+  <g font-family="Arial, sans-serif" fill="#18384b" stroke="#54788a" stroke-width="2">
+    <path d="M38 104 H278 L337 145" fill="none"/>
+    <circle cx="337" cy="145" r="5" fill="#54788a"/>
+    <text x="38" y="82" stroke="none" font-size="19" font-weight="700">Water</text>
+    <text x="38" y="105" stroke="none" font-size="15">Drinking water for each person</text>
+
+    <path d="M38 210 H275 L341 249" fill="none"/>
+    <circle cx="341" cy="249" r="5" fill="#54788a"/>
+    <text x="38" y="188" stroke="none" font-size="19" font-weight="700">Food</text>
+    <text x="38" y="211" stroke="none" font-size="15">Long-life food and can opener</text>
+
+    <path d="M38 322 H268 L356 334" fill="none"/>
+    <circle cx="356" cy="334" r="5" fill="#54788a"/>
+    <text x="38" y="300" stroke="none" font-size="19" font-weight="700">First aid + medicines</text>
+    <text x="38" y="323" stroke="none" font-size="15">Include personal prescriptions</text>
+
+    <path d="M862 104 H622 L553 145" fill="none"/>
+    <circle cx="553" cy="145" r="5" fill="#54788a"/>
+    <text x="585" y="82" stroke="none" font-size="19" font-weight="700">Torch + batteries</text>
+    <text x="585" y="105" stroke="none" font-size="15">Light when power is unavailable</text>
+
+    <path d="M862 210 H625 L558 250" fill="none"/>
+    <circle cx="558" cy="250" r="5" fill="#54788a"/>
+    <text x="585" y="188" stroke="none" font-size="19" font-weight="700">Radio + power bank</text>
+    <text x="585" y="211" stroke="none" font-size="15">Receive updates and charge a phone</text>
+
+    <path d="M862 322 H624 L545 337" fill="none"/>
+    <circle cx="545" cy="337" r="5" fill="#54788a"/>
+    <text x="585" y="300" stroke="none" font-size="19" font-weight="700">Documents + contacts</text>
+    <text x="585" y="323" stroke="none" font-size="15">Copies, cash, and emergency numbers</text>
+  </g>
+</svg>

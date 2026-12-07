@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" role="img" aria-labelledby="title description">
+  <title id="title">Concept sketch of an earthquake-resistant home</title>
+  <desc id="description">A simple two-storey home showing a regular shape, a braced frame, a continuous load path, engineered base isolators, and foundations. This is an educational concept, not a construction plan.</desc>
+  <rect width="980" height="560" rx="18" fill="#f4f8fb"/>
+  <text x="490" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#18384b">Concept only — have every design checked by qualified professionals</text>
+
+  <g stroke="#31596d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M327 172 L490 88 L653 172" fill="#d7e8f1"/>
+    <rect x="348" y="172" width="284" height="235" fill="#fff"/>
+    <path d="M348 289 H632 M348 407 H632" fill="none"/>
+    <path d="M368 185 V394 M612 185 V394" fill="none"/>
+    <path d="M368 394 L490 289 L612 394 M368 289 L490 394 M368 289 L490 185 L612 289" fill="none" stroke="#397895"/>
+    <path d="M348 407 H632" fill="none" stroke="#18384b" stroke-width="9"/>
+    <path d="M368 418 V457 M612 418 V457" fill="none"/>
+    <path d="M337 457 H643 V482 H337Z" fill="#d9c8a9"/>
+  </g>
+
+  <g fill="#e6a84b" stroke="#8c5a12" stroke-width="3">
+    <rect x="353" y="410" width="30" height="12" rx="5"/>
+    <rect x="597" y="410" width="30" height="12" rx="5"/>
+  </g>
+  <g stroke="#d56a44" stroke-width="4" stroke-linecap="round">
+    <path d="M300 226 H337 M300 260 H337 M300 294 H337"/>
+    <path d="M680 226 H643 M680 260 H643 M680 294 H643"/>
+  </g>
+  <path d="M318 245 L332 260 L318 275 M662 245 L648 260 L662 275" fill="none" stroke="#d56a44" stroke-width="4"/>
+  <text x="490" y="525" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#596b75">Ground movement</text>
+
+  <g font-family="Arial, sans-serif" fill="#18384b" stroke="#54788a" stroke-width="2">
+    <path d="M45 115 H285 L328 158" fill="none"/>
+    <circle cx="328" cy="158" r="5" fill="#54788a"/>
+    <text x="45" y="91" stroke="none" font-size="18" font-weight="700">Regular, compact shape</text>
+    <text x="45" y="114" stroke="none" font-size="14">Can help limit twisting</text>
+
+    <path d="M45 245 H267 L381 287" fill="none"/>
+    <circle cx="381" cy="287" r="5" fill="#54788a"/>
+    <text x="45" y="221" stroke="none" font-size="18" font-weight="700">Bracing / shear walls</text>
+    <text x="45" y="244" stroke="none" font-size="14">Resist side-to-side forces</text>
+
+    <path d="M45 378 H288 L360 402" fill="none"/>
+    <circle cx="360" cy="402" r="5" fill="#54788a"/>
+    <text x="45" y="354" stroke="none" font-size="18" font-weight="700">Continuous load path</text>
+    <text x="45" y="377" stroke="none" font-size="14">Connected frame to foundations</text>
+
+    <path d="M935 115 H700 L650 168" fill="none"/>
+    <circle cx="650" cy="168" r="5" fill="#54788a"/>
+    <text x="700" y="91" stroke="none" font-size="18" font-weight="700">Secure roof + contents</text>
+    <text x="700" y="114" stroke="none" font-size="14">Reduce falling-object hazards</text>
+
+    <path d="M935 314 H695 L627 416" fill="none"/>
+    <circle cx="627" cy="416" r="5" fill="#54788a"/>
+    <text x="700" y="287" stroke="none" font-size="18" font-weight="700">Engineered base isolators</text>
+    <text x="700" y="310" stroke="none" font-size="14">Specialist system, not DIY springs</text>
+
+    <path d="M935 432 H680 L640 466" fill="none"/>
+    <circle cx="640" cy="466" r="5" fill="#54788a"/>
+    <text x="700" y="405" stroke="none" font-size="18" font-weight="700">Site-assessed foundations</text>
+    <text x="700" y="428" stroke="none" font-size="14">Designed to local ground + code</text>
+  </g>
+</svg>
