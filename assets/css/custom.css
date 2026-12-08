@@ -1,0 +1,19 @@
+.hextra-card {
+  height: 100%;
+}
+
+.hextra-card > div {
+  display: flex;
+  min-height: 100%;
+  flex-direction: column;
+}
+
+.hextra-card-icon {
+  min-height: 2.5em;
+  align-items: flex-start;
+  line-height: 1.25;
+}
+
+.hextra-card-subtitle {
+  margin-top: 0.5rem;
+}
